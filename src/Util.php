@@ -205,7 +205,7 @@ class Util
      *
      * @return string
      */
-    public static function convertDateTimeObject(\DateTime $dateTime, bool $includeTimezone = true)
+    public static function convertDateTimeObject(\DateTimeInterface $dateTime, bool $includeTimezone = true): string
     {
         $formatString = 'Y-m-d\TH:i:s'.(true === $includeTimezone ? 'P' : '\Z');
 
